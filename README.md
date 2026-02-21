@@ -602,18 +602,3 @@ rm -rf node_modules package-lock.json
 npm install
 ```
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
-
-Built with ❤️ using the MERN stack
-
-## 🙏 Acknowledgments
-
-- MongoDB for the database
-- Express.js for the backend framework
-- React.js for the frontend library
-- Node.js for the runtime environment
-- Tailwind CSS for styling
